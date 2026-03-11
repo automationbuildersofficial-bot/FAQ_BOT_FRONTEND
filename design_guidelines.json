@@ -1,0 +1,126 @@
+{
+  "identity": {
+    "persona": "E1",
+    "mission": "Create a Bengali-first, cognitively clear RAG interface that feels like a premium reading experience, not a generic chatbot.",
+    "principles": [
+      "Clarity is King: Bangla text requires more vertical breathing room. Line-heights must be generous.",
+      "Ink & Paper: The aesthetic should mimic high-quality print on paper—crisp text, high contrast, warm grays.",
+      "Contextual Color: Use distinct colors for topics to aid quick visual scanning."
+    ]
+  },
+  "typography": {
+    "font_family_heading": "\"Hind Siliguri\", sans-serif",
+    "font_family_body": "\"Noto Sans Bengali\", sans-serif",
+    "import_url": "https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@300;400;500;600;700&family=Noto+Sans+Bengali:wght@300;400;500;600&display=swap",
+    "rules": {
+      "headings": "font-bold tracking-tight text-slate-900 dark:text-slate-50",
+      "body": "font-normal leading-relaxed text-slate-700 dark:text-slate-300",
+      "bangla_specifics": "Ensure line-height is at least 1.6 for body text to accommodate Bengali distinct conjuncts (juktakkhor)."
+    }
+  },
+  "colors": {
+    "theme": "light",
+    "palettes": {
+      "primary": {
+        "light": "#0f766e",
+        "dark": "#2dd4bf",
+        "name": "Teal Ink"
+      },
+      "background": {
+        "light": "#f8fafc",
+        "dark": "#020617",
+        "name": "Paper / Void"
+      },
+      "surface": {
+        "light": "#ffffff",
+        "dark": "#0f172a",
+        "name": "Card Surface"
+      }
+    },
+    "topic_colors": {
+      "education": {
+        "bg": "bg-indigo-50 dark:bg-indigo-950/30",
+        "text": "text-indigo-700 dark:text-indigo-300",
+        "border": "border-indigo-200 dark:border-indigo-800"
+      },
+      "health": {
+        "bg": "bg-emerald-50 dark:bg-emerald-950/30",
+        "text": "text-emerald-700 dark:text-emerald-300",
+        "border": "border-emerald-200 dark:border-emerald-800"
+      },
+      "travel": {
+        "bg": "bg-amber-50 dark:bg-amber-950/30",
+        "text": "text-amber-700 dark:text-amber-300",
+        "border": "border-amber-200 dark:border-amber-800"
+      },
+      "technology": {
+        "bg": "bg-cyan-50 dark:bg-cyan-950/30",
+        "text": "text-cyan-700 dark:text-cyan-300",
+        "border": "border-cyan-200 dark:border-cyan-800"
+      },
+      "sports": {
+        "bg": "bg-rose-50 dark:bg-rose-950/30",
+        "text": "text-rose-700 dark:text-rose-300",
+        "border": "border-rose-200 dark:border-rose-800"
+      }
+    }
+  },
+  "layout_strategy": {
+    "container": "max-w-4xl mx-auto px-4 sm:px-6 lg:px-8",
+    "spacing": "Relaxed. Use p-6 or p-8 for cards to allow Bengali text to breathe.",
+    "grid": {
+      "type": "Bento Grid",
+      "specs": "grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6",
+      "instructions": "Use a staggered layout where the most popular topic spans 2 columns if possible, or keep uniform cards with rich imagery."
+    }
+  },
+  "components": {
+    "TopicCard": {
+      "description": "Interactive card for selecting a topic. Must include icon/image, Bangla title, and subtle hover lift.",
+      "styles": "rounded-2xl border border-border bg-card hover:shadow-lg transition-all duration-300 hover:-translate-y-1 overflow-hidden group relative"
+    },
+    "ChatInterface": {
+      "description": "Clean message list with floating input area at the bottom.",
+      "styles": "h-[80vh] flex flex-col bg-background/50 backdrop-blur-sm rounded-xl border border-border shadow-sm overflow-hidden"
+    },
+    "MessageBubble": {
+      "user": "bg-primary text-primary-foreground rounded-2xl rounded-tr-sm self-end max-w-[80%]",
+      "bot": "bg-secondary text-secondary-foreground rounded-2xl rounded-tl-sm self-start max-w-[80%] border border-border/50"
+    },
+    "InputArea": {
+      "description": "Floating pill-shaped input with send button inside.",
+      "styles": "relative flex items-center gap-2 p-2 bg-background border border-input rounded-full shadow-sm focus-within:ring-2 focus-within:ring-ring"
+    }
+  },
+  "assets": {
+    "images": {
+      "education": "https://images.unsplash.com/photo-1758270704384-9df36d94a29d?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDQ2NDF8MHwxfHNlYXJjaHw0fHxlZHVjYXRpb24lMjBjbGFzc3Jvb20lMjBzdHVkZW50JTIwbGVhcm5pbmd8ZW58MHx8fHwxNzczMjYwOTc3fDA&ixlib=rb-4.1.0&q=85",
+      "health": "https://images.unsplash.com/photo-1758691462123-8a17ae95d203?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzMjh8MHwxfHNlYXJjaHw0fHxoZWFsdGglMjBkb2N0b3IlMjBzdGV0aG9zY29wZSUyMHdlbGxuZXNzfGVufDB8fHx8MTc3MzI2MDk3N3ww&ixlib=rb-4.1.0&q=85",
+      "travel": "https://images.unsplash.com/photo-1760715164615-4bb7cea8038f?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA2MDV8MHwxfHNlYXJjaHw0fHx0cmF2ZWwlMjBhZHZlbnR1cmUlMjBiYWNrcGFja2VyJTIwbmF0dXJlJTIwbGFuZHNjYXBlfGVufDB8fHx8MTc3MzI2MDk3OHww&ixlib=rb-4.1.0&q=85",
+      "technology": "https://images.unsplash.com/photo-1770219733996-85ce5b943a18?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDk1ODF8MHwxfHNlYXJjaHwyfHx0ZWNobm9sb2d5JTIwY29kaW5nJTIwYWklMjBmdXR1cmlzdGljJTIwY29tcHV0ZXJ8ZW58MHx8fHwxNzczMjYwOTc5fDA&ixlib=rb-4.1.0&q=85",
+      "sports": "https://images.unsplash.com/photo-1700914299645-8b80d27962d0?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzMzV8MHwxfHNlYXJjaHwyfHxzcG9ydHMlMjBmb290YmFsbCUyMGNyaWNrZXQlMjBydW5uaW5nJTIwYXRobGV0ZXxlbnwwfHx8fDE3NzMyNjA5Nzl8MA&ixlib=rb-4.1.0&q=85"
+    },
+    "icons": "Use Lucide-React icons. Suggested: BookOpen (Edu), Stethoscope (Health), Plane (Travel), Cpu (Tech), Trophy (Sports)."
+  },
+  "instructions_to_main_agent": {
+    "setup": [
+      "Install dependencies: npm install framer-motion lucide-react sonner",
+      "Add Google Fonts link to public/index.html head",
+      "Configure Tailwind config to include the new fonts in theme.fontFamily"
+    ],
+    "implementation_order": [
+      "Setup Fonts & Tailwind Config",
+      "Create reusable UI components (ChatBubble, TopicCard)",
+      "Build Home Page with Bento Grid of Topics",
+      "Build Chat Interface with RAG integration",
+      "Ensure all Bangla text is legible and properly spaced"
+    ],
+    "accessibility": "Ensure text contrast ratio is > 4.5:1. Use keyboard navigation for topic selection."
+  },
+  "UNIVERSAL_GUIDELINES_FOR_MAIN_AGENT": [
+    "Do not use gradients for text.",
+    "Ensure Bangla fonts are loaded before rendering text to avoid FOUT (Flash of Unstyled Text).",
+    "Use 'sonner' for all toast notifications.",
+    "Add 'data-testid' to all interactive elements."
+  ]
+}
