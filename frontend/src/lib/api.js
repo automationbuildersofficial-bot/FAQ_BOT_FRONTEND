@@ -1,5 +1,5 @@
 // External Bangla RAG Chatbot API
-const RAG_API_BASE = process.env.REACT_APP_RAG_API_BASE || "https://bangla-rag-chatbot.onrender.com";
+const RAG_API_BASE = process.env.REACT_APP_RAG_API_BASE;
 
 export const api = {
   // Get all topics
