@@ -1,34 +1,96 @@
-.App-logo {
-    height: 40vmin;
-    pointer-events: none;
+/* Topic Card Colors */
+.topic-education {
+    @apply bg-indigo-50 border-indigo-200 hover:border-indigo-400;
+}
+.topic-education .topic-icon {
+    @apply text-indigo-600;
+}
+.topic-education .topic-badge {
+    @apply bg-indigo-100 text-indigo-700;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-    .App-logo {
-        animation: App-logo-spin infinite 20s linear;
-    }
+.topic-health {
+    @apply bg-emerald-50 border-emerald-200 hover:border-emerald-400;
+}
+.topic-health .topic-icon {
+    @apply text-emerald-600;
+}
+.topic-health .topic-badge {
+    @apply bg-emerald-100 text-emerald-700;
 }
 
-.App-header {
-    background-color: #0f0f10;
-    min-height: 100vh;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    font-size: calc(10px + 2vmin);
-    color: white;
+.topic-travel {
+    @apply bg-amber-50 border-amber-200 hover:border-amber-400;
+}
+.topic-travel .topic-icon {
+    @apply text-amber-600;
+}
+.topic-travel .topic-badge {
+    @apply bg-amber-100 text-amber-700;
 }
 
-.App-link {
-    color: #61dafb;
+.topic-technology {
+    @apply bg-cyan-50 border-cyan-200 hover:border-cyan-400;
+}
+.topic-technology .topic-icon {
+    @apply text-cyan-600;
+}
+.topic-technology .topic-badge {
+    @apply bg-cyan-100 text-cyan-700;
 }
 
-@keyframes App-logo-spin {
-    from {
-        transform: rotate(0deg);
-    }
-    to {
-        transform: rotate(360deg);
-    }
+.topic-sports {
+    @apply bg-rose-50 border-rose-200 hover:border-rose-400;
+}
+.topic-sports .topic-icon {
+    @apply text-rose-600;
+}
+.topic-sports .topic-badge {
+    @apply bg-rose-100 text-rose-700;
+}
+
+/* Chat message bubbles */
+.message-user {
+    @apply bg-primary text-primary-foreground rounded-2xl rounded-tr-sm;
+}
+
+.message-bot {
+    @apply bg-secondary text-secondary-foreground rounded-2xl rounded-tl-sm border border-border/50;
+}
+
+/* Animations */
+.animate-stagger-1 { animation-delay: 0.1s; }
+.animate-stagger-2 { animation-delay: 0.2s; }
+.animate-stagger-3 { animation-delay: 0.3s; }
+.animate-stagger-4 { animation-delay: 0.4s; }
+.animate-stagger-5 { animation-delay: 0.5s; }
+
+/* Typing indicator */
+.typing-dot {
+    @apply w-2 h-2 bg-muted-foreground/50 rounded-full;
+    animation: typing-bounce 1.4s ease-in-out infinite both;
+}
+
+.typing-dot:nth-child(1) { animation-delay: -0.32s; }
+.typing-dot:nth-child(2) { animation-delay: -0.16s; }
+
+@keyframes typing-bounce {
+    0%, 80%, 100% { transform: scale(0.6); opacity: 0.5; }
+    40% { transform: scale(1); opacity: 1; }
+}
+
+/* Topic image overlay */
+.topic-image-overlay {
+    background: linear-gradient(to top, rgba(0,0,0,0.7) 0%, rgba(0,0,0,0) 100%);
+}
+
+/* Glass effect */
+.glass-effect {
+    background: rgba(255, 255, 255, 0.8);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+}
+
+.dark .glass-effect {
+    background: rgba(15, 23, 42, 0.8);
 }
