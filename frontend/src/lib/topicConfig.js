@@ -58,7 +58,7 @@ export const topicConfig = {
     name: "খেলাধুলা",
     name_en: "Sports",
     icon: Trophy,
-    image: "https://images.unsplash.com/photo-1461896836934- voices?w=800&auto=format&fit=crop&q=80",
+    image: "https://images.unsplash.com/photo-1706412215593-153a556ceb09?w=800&auto=format&fit=crop&q=80",
     bgClass: "bg-rose-50",
     borderClass: "border-rose-200 hover:border-rose-400",
     iconClass: "text-rose-600",
