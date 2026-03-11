@@ -5,7 +5,7 @@ import { MessageCircle, BookOpen, Sparkles, ArrowRight, Menu, X } from "lucide-r
 import { Button } from "@/components/ui/button";
 import { Card } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
-import { Sheet, SheetContent, SheetTrigger } from "@/components/ui/sheet";
+import { Sheet, SheetContent, SheetTrigger, SheetTitle } from "@/components/ui/sheet";
 import { ScrollArea } from "@/components/ui/scroll-area";
 import api from "@/lib/api";
 import { getTopicConfig } from "@/lib/topicConfig";
@@ -74,7 +74,8 @@ const HomePage = () => {
                   {mobileMenuOpen ? <X className="w-5 h-5" /> : <Menu className="w-5 h-5" />}
                 </Button>
               </SheetTrigger>
-              <SheetContent side="right" className="w-80">
+              <SheetContent side="right" className="w-80" aria-describedby={undefined}>
+                <SheetTitle className="sr-only">মেনু</SheetTitle>
                 <div className="flex flex-col gap-4 mt-8">
                   <Button
                     onClick={() => {
